@@ -1,5 +1,5 @@
 {% set name = "pycsep" %}
-{% set version = "0.8.0" %}
+{% set version = "0.8.1" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pycsep-{{ version }}.tar.gz
-  sha256: a56405b3cb9408e33a3f8494fe182b44eb89bbc77bca4439c359540840042831
+  sha256: 31ff66413e537d63a731b50f63becedfa0c9f87c5df929edb5723ac3cf00d4cb
 
 build:
   number: 0
@@ -25,7 +25,6 @@ requirements:
     - cartopy
     - matplotlib-base
     - numpy
-    - obspy
     - pandas
     - pyproj
     - python >={{ python_min }}
@@ -46,7 +45,7 @@ test:
     - python {{ python_min }}
 
 about:
-  home: https://github.com/csetesting/pycsep
+  home: https://github.com/cseptesting/pycsep
   summary: Python tools from the Collaboratory for the Study of Earthquake Predictability
   license: BSD-3-Clause
   license_file: LICENSE
