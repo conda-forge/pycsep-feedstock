@@ -11,7 +11,7 @@ source:
   sha256: 48858b02b065fc93ceb87720a68990bb072e9164e20477b720a6dbd371bcf630
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
@@ -19,7 +19,8 @@ requirements:
   host:
     - pip
     - python {{ python_min }}
-    - setuptools
+    - setuptools >=69
+    - setuptools-scm >=8
     - wheel
   run:
     - cartopy
