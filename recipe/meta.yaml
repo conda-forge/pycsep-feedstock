@@ -1,5 +1,5 @@
 {% set name = "pycsep" %}
-{% set version = "0.8.1" %}
+{% set version = "0.8.2" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pycsep-{{ version }}.tar.gz
-  sha256: 31ff66413e537d63a731b50f63becedfa0c9f87c5df929edb5723ac3cf00d4cb
+  sha256: 48858b02b065fc93ceb87720a68990bb072e9164e20477b720a6dbd371bcf630
 
 build:
   number: 0
